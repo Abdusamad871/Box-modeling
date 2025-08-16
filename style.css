@@ -1,0 +1,34 @@
+body{
+    background-color: #2A5D5A;
+}
+
+h1{
+    text-align: center;
+    background-color: brown;
+    color: white;
+    padding: 10px;
+    width: 500px;
+    border: 2px solid blueviolet;
+}
+.size{
+    background-color: black;
+    border: 3px solid red;
+    padding: 20px;
+    width: 500px;
+    margin-left: 30%;
+
+}
+
+p{
+    background-color: #1FE8B7;
+    padding: 10px;
+    width: 450px;
+    margin-left: 10px;
+
+}
+
+
+.bot {
+    display: flex;
+    justify-content: center;
+}
